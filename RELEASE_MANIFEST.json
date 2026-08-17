@@ -1,0 +1,321 @@
+{
+  "schema_version": "anonymous-release-manifest-v1",
+  "file_count": 63,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 375,
+      "sha256": "6cb0378870f9b05910a0d5350170e997fef8e5165d12200f98ade66d9b96770a"
+    },
+    {
+      "path": "docs/reproduction.md",
+      "bytes": 3059,
+      "sha256": "72ef80d71c806e3c8284be521e55eb16e2f84bae995d253188c3048baa54f1a8"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "protocol/clip_b32_manifest.json",
+      "bytes": 310,
+      "sha256": "d6938c6439840e4faa34eaa14742eb4cb351c62fa80c08261fb80a1c4aed611b"
+    },
+    {
+      "path": "protocol/clip_l14_manifest.json",
+      "bytes": 799,
+      "sha256": "0fe577d05e34cab80dff52363e1f789f6c6659ce075924a0d412d4142dbb8f97"
+    },
+    {
+      "path": "protocol/confirmatory_deviations.md",
+      "bytes": 1356,
+      "sha256": "3642e527f9321fa18372de469d0d4ea4ec65a3b369e0c6433a4155b389ff562c"
+    },
+    {
+      "path": "protocol/confirmatory_protocol.md",
+      "bytes": 2140,
+      "sha256": "1d4d52da1f8ea8fd1df58410bb87f5db9adc86319183c355c780bee88567b329"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4132,
+      "sha256": "510bfe9ff54970454c5a80c9686d560c453ba49a62390f38c48fa9a6526961f3"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 179,
+      "sha256": "138cdade75210156f970adf213d2ac77e02d2f09cd6848f06c16ad67f5734ce9"
+    },
+    {
+      "path": "results/audit/assembly101_partmetric_a101_summary.json",
+      "bytes": 1630,
+      "sha256": "bc6e0b391b7b8be96690a532456a56a98cfc19934ecaacb1a441346aba6e01fc"
+    },
+    {
+      "path": "results/audit/assembly101_replication.json",
+      "bytes": 375343,
+      "sha256": "b1ef1de912e24640f1b72204ec04b9b30362bc0b43239e8fb10abf423ab0f113"
+    },
+    {
+      "path": "results/audit/assembly101_transition_concentration.json",
+      "bytes": 238069,
+      "sha256": "9feab98be9fdbef240df61e11e4387035d88e90e8f63508715a2a16359599349"
+    },
+    {
+      "path": "results/audit/d1_temporal_controls_summary.json",
+      "bytes": 2497,
+      "sha256": "169a0824afa3194e0664749470e9b11ea368c8fca420f196f7481360bdb05b6a"
+    },
+    {
+      "path": "results/audit/manuscript_numeric_summary.json",
+      "bytes": 12193,
+      "sha256": "b0ce7c53bc1ad1b2f3a59ded0fe3a3354fc98b242719eb045fa627749961a573"
+    },
+    {
+      "path": "results/audit/method_configuration.json",
+      "bytes": 631,
+      "sha256": "9809fdb7ac3820015a752c4c880fd5a2f6be9633353dbcd68f17909755a9ba57"
+    },
+    {
+      "path": "results/audit/part_correspondence_full.json",
+      "bytes": 7185,
+      "sha256": "f7a95c7c5fc41a71c218937047aab73034ef5d2931a4ca82cdcb1902ba62d9ef"
+    },
+    {
+      "path": "results/audit/representation_ladder_results.json",
+      "bytes": 19090,
+      "sha256": "a3ecce10c5a77fbb2c6a2ebc060fdf81d749fd739408afb5893295872b4b83d9"
+    },
+    {
+      "path": "results/confirmatory/assembly101_confirmatory_dino_38toys_700.json",
+      "bytes": 375505,
+      "sha256": "ebbefe35563d0dbf4523b829ceeb740252692b8ff848bf8ad0f6c2de0f916b7e"
+    },
+    {
+      "path": "results/confirmatory/assembly101_confirmatory_partmetric_37toys_680.json",
+      "bytes": 473430,
+      "sha256": "9868795525ce25d824f5a557a99a28c11b7e10f066c3f22c476dfac8e8e1089c"
+    },
+    {
+      "path": "results/confirmatory/clip_l14_336_d1_temporal_controls.json",
+      "bytes": 754678,
+      "sha256": "1a24a19e52eeced8bd30b0f29caea60af9bb770761da39f526e1ce976e88ef36"
+    },
+    {
+      "path": "results/confirmatory/confirmatory_validation.json",
+      "bytes": 1268,
+      "sha256": "8af6566f7339f24360492d235ef0b688abf8467b8df37e5832eea31718840222"
+    },
+    {
+      "path": "results/ledgers/d1_part_metric_available94_seed53.json",
+      "bytes": 532747,
+      "sha256": "f85b7073917d152e0146cb435d7fb6da37006240dde161c2eb0d0976aa86f411"
+    },
+    {
+      "path": "results/ledgers/d1_part_metric_available94_seed54.json",
+      "bytes": 532770,
+      "sha256": "39a12ba076efc3180ac92f2c67ee5be2b639ef7fce07f8315b151fe91fd4f371"
+    },
+    {
+      "path": "results/ledgers/d1_part_metric_available94_seed55.json",
+      "bytes": 532797,
+      "sha256": "feac26ccab7ab71c343b5f019ef165970d53424855b93679b0fa2f375ef991b6"
+    },
+    {
+      "path": "results/ledgers/d1_partmetric_tmlr_ablation_seed53.json",
+      "bytes": 1116860,
+      "sha256": "84fcb289ce6e2544489ca00944ff953e3082b073f7fad036df2eb1b35dd372f0"
+    },
+    {
+      "path": "results/ledgers/d1_partmetric_tmlr_ablation_seed54.json",
+      "bytes": 1116954,
+      "sha256": "7a9a343348602a444db20cc509e8ce890c8f13aed4bef4581097c44f37521cfb"
+    },
+    {
+      "path": "results/ledgers/d1_partmetric_tmlr_ablation_seed55.json",
+      "bytes": 1117034,
+      "sha256": "46e1b437148056eaf1880b005bbc0cc7ce20adf90ad3c8b938ef130069a06f51"
+    },
+    {
+      "path": "results/ledgers/d1_raw_all_tokens_dinov2_base.json",
+      "bytes": 720227,
+      "sha256": "2bd6641c1c923a2ce5f9feafd9b497b74578a5835077b42dfc8d236600a8a505"
+    },
+    {
+      "path": "results/ledgers/d1_raw_all_tokens_dinov2_large.json",
+      "bytes": 720242,
+      "sha256": "ed9e2e85d2346659254480ace612344f50eff2a6f7586c5b193f4d17c00b3f21"
+    },
+    {
+      "path": "results/ledgers/d1_temporal_controls_dinov2_large.json",
+      "bytes": 754637,
+      "sha256": "e8efc255c6d7e4829cac8a73618ac7881fdbe10c3fb7cd2129833290c2b886b8"
+    },
+    {
+      "path": "results/ledgers/t1_raw_patchset_controls.json",
+      "bytes": 876364,
+      "sha256": "179d74d55f9f0c1f18ad2de5a51cb0385280e1ce4524cef8b7923f0554123e08"
+    },
+    {
+      "path": "scripts/analyze_assembly101_transition_concentration.py",
+      "bytes": 9793,
+      "sha256": "3ccf5faa038a868b9716d03d4657646bcf9620d31fd62abeb0083b799749c630"
+    },
+    {
+      "path": "scripts/audit_oracle_coverage.py",
+      "bytes": 8867,
+      "sha256": "fa075d7728198df86b4d3fe79e400179b91fb12417356fbefdb996df61e7adec"
+    },
+    {
+      "path": "scripts/audit_release.py",
+      "bytes": 4972,
+      "sha256": "05b49f9e2e2291f851460667e223757da2481e754f3365db65c5787c44c8dfcf"
+    },
+    {
+      "path": "scripts/build_confirmatory_artifact.py",
+      "bytes": 2445,
+      "sha256": "be759ffa461d0955389453ef1dc5d55c26cca66383fc505f97878731c62c89be"
+    },
+    {
+      "path": "scripts/build_manuscript_numeric_summary.py",
+      "bytes": 13373,
+      "sha256": "ff1cfde8d64e951fca3639bbf356dc475acda0a807267b48955758fff6017b4a"
+    },
+    {
+      "path": "scripts/build_partmetric_eligible_manifest.py",
+      "bytes": 5537,
+      "sha256": "07e9cc331a1864d8e16a37432a66367331d8caca2d706c583f470255be8ec657"
+    },
+    {
+      "path": "scripts/compute_clip_token_sensitivity.py",
+      "bytes": 4381,
+      "sha256": "8d925ac042035c905e3f8098df48297cab09141a9e290d4278108f44c446df16"
+    },
+    {
+      "path": "scripts/compute_representation_ladder_contrasts.py",
+      "bytes": 9028,
+      "sha256": "7793f52985e3457592a842b087416a484d280c6a9227ad74bb96ca48c34bc0ca"
+    },
+    {
+      "path": "scripts/download_assembly101_videos.py",
+      "bytes": 1339,
+      "sha256": "e5b3bec6c79fe55b493b393cb22c79d06768d0e7f0849d17dbc05489c8d16b59"
+    },
+    {
+      "path": "scripts/extract_assembly101_manifest_features.py",
+      "bytes": 2422,
+      "sha256": "27da236f8ebfde9d60f6535fab7144c164bec50948d1962e76483569187c52d7"
+    },
+    {
+      "path": "scripts/extract_clip_d1_feature_variants.py",
+      "bytes": 5582,
+      "sha256": "b555c40b23244e1a9fe93102f2529772f46a77ee035d824dd26e856b774f2484"
+    },
+    {
+      "path": "scripts/extract_clip_d1_features.py",
+      "bytes": 4720,
+      "sha256": "caec7f92b0f4e688e7feb32f2b4b5af1e5cc7e6e6e9a272e4f56f1638a83a48a"
+    },
+    {
+      "path": "scripts/extract_clip_highres_d1_features.py",
+      "bytes": 5288,
+      "sha256": "68fe25e73126d8c96fa6535b9dfba655eef7838a20128f558a2833f64e7f4acf"
+    },
+    {
+      "path": "scripts/prepare_assembly101_manifest.py",
+      "bytes": 11769,
+      "sha256": "12126ff88182f0cc098293d3ce44f45ec717168a6f961c254cf9a38bfd8cb023"
+    },
+    {
+      "path": "scripts/run_assembly101_confirmatory.sh",
+      "bytes": 2095,
+      "sha256": "527517ddf7871911ee5a1f470caff55d3aa21b30211b70ffd2d72a070ea28646"
+    },
+    {
+      "path": "scripts/run_assembly101_replication.py",
+      "bytes": 12870,
+      "sha256": "af4faebae88bce554263840dd79e5c12ea079725de8ed40ffa4687b0d1ff24ba"
+    },
+    {
+      "path": "scripts/run_clip_highres_confirmatory.sh",
+      "bytes": 1787,
+      "sha256": "335b50d80958a5e0998de79415e8fd1f5f783641ea6e13f95dfffefdba3a2a5e"
+    },
+    {
+      "path": "scripts/run_d1_mask_privileged_student.py",
+      "bytes": 14937,
+      "sha256": "0341c7d8cbde0b9915b7c944a4bc355866edf05f711ad47d11fb71443ce83ba9"
+    },
+    {
+      "path": "scripts/run_d1_oracle.py",
+      "bytes": 15245,
+      "sha256": "bc034fdd4787926eedbb00b6ce1c1022c4bf2536f67d7145730d76e8962feeae"
+    },
+    {
+      "path": "scripts/run_d1_part_metric_probe.py",
+      "bytes": 14223,
+      "sha256": "95e45ee9bf2f1fc62ea4af235c62393ea5761c25040a040eff02ba60d9b74462"
+    },
+    {
+      "path": "scripts/run_d1_partmetric_tmlr_ablation.py",
+      "bytes": 17633,
+      "sha256": "fa99d35a52da18b89d1d9ec04fd67ae0fc61bf45a81a1b892a191478f1e33a69"
+    },
+    {
+      "path": "scripts/run_d1_patch_temporal_student.py",
+      "bytes": 11938,
+      "sha256": "68d3aca905e94835820da28039283d767323367d12f0da6ebe44429d5c1c11aa"
+    },
+    {
+      "path": "scripts/run_d1_raw_all_tokens.py",
+      "bytes": 6478,
+      "sha256": "e73d68ced618471116f4c6038104ebd10b884fa6e3f2def780f7eadb3f9da75d"
+    },
+    {
+      "path": "scripts/run_d1_student.py",
+      "bytes": 10166,
+      "sha256": "0b9ac7b38ddf717e3d47a18160e470bf5ca8fe7e1fccb12e65a1830414ef6acb"
+    },
+    {
+      "path": "scripts/run_d1_temporal_controls.py",
+      "bytes": 17501,
+      "sha256": "f53a06c3eba8a24c9b1b0e21291589745d4feb402f911507dd4eacee0420a47c"
+    },
+    {
+      "path": "scripts/run_partmetric_a101.py",
+      "bytes": 23427,
+      "sha256": "0f7f2963c37f6ec820cecbbda9f2f526512441c3be221fe6d7fbb1131d99f384"
+    },
+    {
+      "path": "scripts/run_replication.py",
+      "bytes": 12870,
+      "sha256": "af4faebae88bce554263840dd79e5c12ea079725de8ed40ffa4687b0d1ff24ba"
+    },
+    {
+      "path": "scripts/run_t1_oracle.py",
+      "bytes": 10380,
+      "sha256": "5da30b8f812762409cc3d58258ae914c8cd387d4f1db048fb3b324bf54f3f4c8"
+    },
+    {
+      "path": "scripts/run_t1_part_metric_probe.py",
+      "bytes": 10121,
+      "sha256": "0118092ae287f4ef4d760d59317976cf3e30e65edb4388e84a00b3984d332142"
+    },
+    {
+      "path": "scripts/run_t1_raw_patchset_controls.py",
+      "bytes": 8793,
+      "sha256": "c2fc94c7b6329a2c62c17d97b549be9e0c766c33a8433cda3dd205bf94dc42e0"
+    },
+    {
+      "path": "scripts/run_t1_soft_part_transport.py",
+      "bytes": 13604,
+      "sha256": "5cd203f7c3e10f65ecc039084bddec6ca153542b8e35705111290b4e5ed39dea"
+    },
+    {
+      "path": "scripts/validate_confirmatory_artifact.py",
+      "bytes": 5380,
+      "sha256": "23d5ce1729870896d2dbbcdabd569c35ef7ea7157f7f63dc89dbd61062aa908c"
+    }
+  ]
+}

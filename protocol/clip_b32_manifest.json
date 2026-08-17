@@ -1,0 +1,9 @@
+{
+  "model_name": "openai/clip-vit-base-patch32",
+  "native_patch_grid": [7, 7],
+  "global_dimension": 512,
+  "projected_patch_dimension": 512,
+  "image_count": 1671,
+  "paths_sha256": "6ee03edbd484791d82274e5b8a862dfb1c557e0da63e48119f1f2180ec684a11",
+  "task": "IKEA-Bench D1 cross_view_matching"
+}

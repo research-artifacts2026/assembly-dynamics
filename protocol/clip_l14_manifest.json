@@ -1,0 +1,27 @@
+{
+  "all_shards_complete": true,
+  "assigned_count": 209,
+  "cached_count": 1671,
+  "features_added": 209,
+  "global_dimension": 768,
+  "image_count": 1671,
+  "image_size": 336,
+  "model_name": "openai/clip-vit-large-patch14-336",
+  "native_patch_grid": [
+    24,
+    24
+  ],
+  "patch_size": 14,
+  "paths_sha256": "6ee03edbd484791d82274e5b8a862dfb1c557e0da63e48119f1f2180ec684a11",
+  "projected_patch_dimension": 768,
+  "revision": "ce19dc912ca5cd21c8a653c79e251e808ccabcd1",
+  "schema_version": "clip-highres-d1-features-v1",
+  "shard_count": 8,
+  "shard_index": 0,
+  "software": {
+    "torch": "2.1.2+cu121",
+    "transformers": "4.37.2"
+  },
+  "task": "IKEA-Bench D1 cross_view_matching",
+  "token_definition": "normalize(visual_projection(last_hidden_state_patch))"
+}

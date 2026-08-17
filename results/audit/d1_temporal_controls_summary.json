@@ -1,0 +1,54 @@
+{
+  "protocol": {
+    "task": "D1 Cross-View Matching",
+    "questions": 350,
+    "products": 29,
+    "evaluation": "5-fold product-disjoint OOF",
+    "classifier": "fold-local logistic regression, L2=0.1",
+    "bootstrap": "20000 product-cluster replicates",
+    "multiplicity": "Holm correction across nine planned mechanism contrasts"
+  },
+  "accuracy_percent": {
+    "dinov2_large": {
+      "global": 58.2857, "global_quadratic": 59.7143,
+      "frame_mean": 58.8571, "frame_mean_std": 62.2857,
+      "frame_centroid": 64.5714, "frame_reverse": 64.5714,
+      "frame_global": 60.2857, "dtw_centroid": 59.1429,
+      "visil_chamfer": 66.8571, "raw_nearest": 66.5714,
+      "raw_hungarian": 68.0, "raw_no_assignment": 66.2857,
+      "raw_composite": 66.8571,
+      "partmetric_mean": 67.62, "partmetric_population_sd": 0.94
+    },
+    "dinov2_base": {
+      "global": 59.4286, "global_quadratic": 60.2857,
+      "frame_mean": 59.4286, "frame_mean_std": 62.8571,
+      "frame_centroid": 65.1429, "frame_reverse": 62.8571,
+      "frame_global": 62.5714, "dtw_centroid": 62.0,
+      "visil_chamfer": 66.5714, "raw_nearest": 67.4286,
+      "raw_hungarian": 65.4286, "raw_no_assignment": 66.8571,
+      "raw_composite": 66.0,
+      "partmetric_mean": 68.0, "partmetric_population_sd": 1.53
+    }
+  },
+  "key_contrasts_percentage_points": {
+    "dinov2_large_frame_centroid_minus_global": {
+      "estimate": 6.2857, "ci95": [2.158, 10.563],
+      "p_nominal": 0.00350, "p_holm": 0.03150,
+      "product_wins_ties_losses": [14, 11, 4]
+    },
+    "dinov2_large_visil_minus_global": {
+      "estimate": 8.5714, "ci95": [2.588, 14.894],
+      "p_nominal": 0.00620, "p_holm": 0.04960,
+      "product_wins_ties_losses": [16, 8, 5]
+    },
+    "dinov2_large_raw_minus_frame_centroid": {
+      "estimate": 2.2857, "ci95_includes_zero": true, "p_holm": 0.954
+    },
+    "dinov2_base_frame_centroid_minus_global": {
+      "estimate": 5.7143, "ci95": [1.330, 10.217],
+      "p_nominal": 0.0125, "p_holm": 0.112,
+      "product_wins_ties_losses": [17, 6, 6]
+    }
+  },
+  "interpretation": "Patch-derived frame statistics account for most of the observed DINO gain. Mean-only and frame-global controls do not reproduce the gain, reversal does not reduce DINOv2-L accuracy, and DTW is weak. A ViSiL-style no-early-pooling matcher is strong, so the paper claims controlled attribution and boundary evidence rather than novelty of local video matching itself."
+}

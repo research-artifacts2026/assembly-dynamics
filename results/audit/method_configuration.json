@@ -1,0 +1,23 @@
+{
+  "schema_version": "partmetric-config-v1",
+  "backbone_width": 1024,
+  "projector_hidden_width": 256,
+  "metric_width": 128,
+  "spatial_pool_side": 8,
+  "foreground_topk": 16,
+  "triplet_margin": 0.2,
+  "foreground_loss_weight": 0.25,
+  "epochs": 6,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.001,
+  "triplet_batch_size": 512,
+  "foreground_frame_batch_size": 64,
+  "gradient_clip_norm": 2.0,
+  "classifier_l2": 0.1,
+  "folds": 5,
+  "d1_seeds": [53, 54, 55],
+  "bootstrap_repetitions": 20000,
+  "soft_adapter_epochs": 40,
+  "soft_adapter_learning_rate": 0.0002,
+  "soft_adapter_batch_questions": 16
+}

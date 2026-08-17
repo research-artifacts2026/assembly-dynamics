@@ -1,0 +1,41 @@
+{
+  "confirmatory_manifest": {
+    "class_balance": {
+      "0": 350,
+      "1": 350
+    },
+    "clips": 760,
+    "pairs": 700,
+    "toy_disjoint_folds": true,
+    "toys": 38,
+    "videos": 76
+  },
+  "initial_confirmatory_toy_overlap": [],
+  "missing_features": [],
+  "partmetric_manifest": {
+    "class_balance": {
+      "0": 340,
+      "1": 340
+    },
+    "clips": 740,
+    "pairs": 680,
+    "toy_disjoint_folds": true,
+    "toys": 37,
+    "videos": 74
+  },
+  "result_coverage": {
+    "assembly101_confirmatory": 700,
+    "assembly101_partmetric_eligible": 680,
+    "clip_high_resolution_d1": 350
+  },
+  "sha256": {
+    "a101_result": "1caea2ce46fb0eca0dba8873d5110454064d49c5ca94315a0694a40ac30f2612",
+    "clip_result": "de78ba8e4823fbd9435cba42a7e8ccc654566acddf366e4f0b4b4fc2e76c3825",
+    "confirmatory_manifest": "815d88bf73fb6b08622f68158a96d7438dca3a9995be1b53ac2f2a053045af93",
+    "initial_manifest": "4fe86fcdcf931dc041b90bf7e71dac8f3d86163abd297943db8946f8cde3a7bb",
+    "partmetric_manifest": "202455fa7aafbdd1484e2396d45d2de5626a951558a55217bc1278370639139b",
+    "partmetric_result": "9868795525ce25d824f5a557a99a28c11b7e10f066c3f22c476dfac8e8e1089c"
+  },
+  "status": "passed",
+  "video_size_mismatches": []
+}

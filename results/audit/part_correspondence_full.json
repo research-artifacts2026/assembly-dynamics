@@ -1,0 +1,253 @@
+{
+  "coverage": {
+    "annotation_rows": 20435,
+    "exact_time_rgb_frames": 20354,
+    "extraction_failures_for_available_videos": 0,
+    "maximum_time_quantization_error_seconds": 0.016666666666666666,
+    "source_videos_available": 94,
+    "source_videos_expected": 97,
+    "unavailable_video_ids": [
+      "e5KVNqtdzwI",
+      "v2WIzqdTfRE",
+      "xEIsP3h9EVQ"
+    ],
+    "visible_part_instances": 28065
+  },
+  "d1": {
+    "aggregate": {
+      "fused": {
+        "mean": 0.6761904761904761,
+        "population_std": 0.009428090415820642,
+        "values": [
+          0.6628571428571428,
+          0.6828571428571428,
+          0.6828571428571428
+        ]
+      },
+      "fused_delta_vs_raw": {
+        "mean": 0.09333333333333331,
+        "population_std": 0.009428090415820642,
+        "values": [
+          0.07999999999999996,
+          0.09999999999999998,
+          0.09999999999999998
+        ]
+      },
+      "part": {
+        "mean": 0.6533333333333333,
+        "population_std": 0.011741740958036147,
+        "values": [
+          0.6514285714285715,
+          0.64,
+          0.6685714285714286
+        ]
+      },
+      "raw": {
+        "mean": 0.5828571428571429,
+        "population_std": 0.0,
+        "values": [
+          0.5828571428571429,
+          0.5828571428571429,
+          0.5828571428571429
+        ]
+      }
+    },
+    "folds_pooled_over_seeds": [
+      {
+        "delta": 0.09956709956709953,
+        "fold": 0,
+        "fused": 0.7359307359307359,
+        "n_over_seed_repeats": 231,
+        "raw": 0.6363636363636364
+      },
+      {
+        "delta": 0.07575757575757569,
+        "fold": 1,
+        "fused": 0.6553030303030303,
+        "n_over_seed_repeats": 264,
+        "raw": 0.5795454545454546
+      },
+      {
+        "delta": 0.04597701149425293,
+        "fold": 2,
+        "fused": 0.7011494252873564,
+        "n_over_seed_repeats": 87,
+        "raw": 0.6551724137931034
+      },
+      {
+        "delta": 0.10394265232974909,
+        "fold": 3,
+        "fused": 0.5985663082437276,
+        "n_over_seed_repeats": 279,
+        "raw": 0.4946236559139785
+      },
+      {
+        "delta": 0.1164021164021164,
+        "fold": 4,
+        "fused": 0.7354497354497355,
+        "n_over_seed_repeats": 189,
+        "raw": 0.6190476190476191
+      }
+    ],
+    "n": 350,
+    "paired_cluster_bootstrap": {
+      "ci95": [
+        0.04132973944294699,
+        0.14625875723423695
+      ],
+      "products": 29,
+      "repetitions": 20000,
+      "seed": 20260804,
+      "seeds": 3,
+      "two_sided_p": 0.0002,
+      "unit": "paired product-cluster bootstrap with seed resampling"
+    },
+    "per_seed": [
+      {
+        "fused": 0.6628571428571428,
+        "fused_delta_vs_raw": 0.07999999999999996,
+        "part": 0.6514285714285715,
+        "raw": 0.5828571428571429,
+        "seed": 53
+      },
+      {
+        "fused": 0.6828571428571428,
+        "fused_delta_vs_raw": 0.09999999999999998,
+        "part": 0.64,
+        "raw": 0.5828571428571429,
+        "seed": 54
+      },
+      {
+        "fused": 0.6828571428571428,
+        "fused_delta_vs_raw": 0.09999999999999998,
+        "part": 0.6685714285714286,
+        "raw": 0.5828571428571429,
+        "seed": 55
+      }
+    ],
+    "privileged_oracle": 0.6914285714285714
+  },
+  "negative_controls": {
+    "frozen_mask_feature_fusion": 0.58,
+    "generic_mask_affinity_student": 0.5428571428571428,
+    "global_linear_state_distillation": 0.44571428571428573,
+    "local_slot_bigru_student": 0.5657142857142857,
+    "raw_plus_global_distillation": 0.5171428571428571
+  },
+  "protocol": {
+    "d1_inference": "RGB video clips only",
+    "evaluation": "five-fold product-disjoint out-of-fold",
+    "privileged_training": "masks and within-product part identities; held-out product fold excluded",
+    "source_coverage": "94 of 97 public IMAW videos",
+    "t1_inference": "RGB video clip plus candidate manual diagrams"
+  },
+  "resource_conditioned_context": {
+    "best_open_vlm": {
+      "d1": 0.637,
+      "model": "Qwen3.5-27B",
+      "t1": 0.594
+    },
+    "best_proprietary_vlm": {
+      "d1": 0.711,
+      "model": "Gemini-3-Flash",
+      "t1": 0.653
+    },
+    "note": "IKEA-Bench zero-shot VLM values use a different resource condition and are contextual, not matched baselines."
+  },
+  "schema_version": "part-correspondence-full-v1",
+  "source_files": [
+    {
+      "path": "results/ledgers/d1_part_metric_available94_seed53.json",
+      "sha256": "f85b7073917d152e0146cb435d7fb6da37006240dde161c2eb0d0976aa86f411"
+    },
+    {
+      "path": "results/ledgers/d1_part_metric_available94_seed54.json",
+      "sha256": "39a12ba076efc3180ac92f2c67ee5be2b639ef7fce07f8315b151fe91fd4f371"
+    },
+    {
+      "path": "results/ledgers/d1_part_metric_available94_seed55.json",
+      "sha256": "feac26ccab7ab71c343b5f019ef165970d53424855b93679b0fa2f375ef991b6"
+    },
+    {
+      "path": "results/ledgers/t1_part_metric_available94_seed53.json",
+      "sha256": "c2f6864f6f53163fbe23ab8f65e2fb455f89d07dff185685c2d560c290bf3986"
+    },
+    {
+      "path": "results/ledgers/t1_part_metric_available94_seed54.json",
+      "sha256": "de95aa73ee4d5dc1512efb45559b713107227918369a991d8736b188f27a5fb1"
+    },
+    {
+      "path": "results/ledgers/t1_part_metric_available94_seed55.json",
+      "sha256": "bbbf4311e437774fa2a96cd6eb1a4bbf812ec6ed541d72a15233576203a2376d"
+    },
+    {
+      "path": "results/ledgers/t1_soft_part_transport_available94_seed53.json",
+      "sha256": "e5c5755c0ab994984c7f7abe0490903a8f9676858fd69278c8c2b19afbdedf1d"
+    }
+  ],
+  "t1": {
+    "aggregate": {
+      "fused": {
+        "mean": 0.4916666666666667,
+        "population_std": 0.00966001926614135,
+        "values": [
+          0.496875,
+          0.478125,
+          0.5
+        ]
+      },
+      "fused_delta_vs_raw": {
+        "mean": 0.04479166666666665,
+        "population_std": 0.00966001926614135,
+        "values": [
+          0.04999999999999999,
+          0.03125,
+          0.05312499999999998
+        ]
+      },
+      "part": {
+        "mean": 0.46979166666666666,
+        "population_std": 0.012842529172852033,
+        "values": [
+          0.453125,
+          0.471875,
+          0.484375
+        ]
+      },
+      "raw": {
+        "mean": 0.446875,
+        "population_std": 0.0,
+        "values": [
+          0.446875,
+          0.446875,
+          0.446875
+        ]
+      }
+    },
+    "n": 320,
+    "per_seed": [
+      {
+        "fused": 0.496875,
+        "fused_delta_vs_raw": 0.04999999999999999,
+        "part": 0.453125,
+        "raw": 0.446875,
+        "seed": 53
+      },
+      {
+        "fused": 0.478125,
+        "fused_delta_vs_raw": 0.03125,
+        "part": 0.471875,
+        "raw": 0.446875,
+        "seed": 54
+      },
+      {
+        "fused": 0.5,
+        "fused_delta_vs_raw": 0.05312499999999998,
+        "part": 0.484375,
+        "raw": 0.446875,
+        "seed": 55
+      }
+    ],
+    "soft_transport_negative_control": 0.46875
+  }
+}

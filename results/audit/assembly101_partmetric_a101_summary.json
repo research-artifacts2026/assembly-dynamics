@@ -1,0 +1,48 @@
+{
+  "schema_version": "assembly101-partmetric-a101-summary-v1",
+  "protocol": {
+    "task": "binary cross-view procedural-state matching",
+    "pairs": 700,
+    "toys": 30,
+    "folds": "5-fold toy-ID-disjoint",
+    "encoder": "frozen DINOv2-L",
+    "method": "PartMetric-A101 (box-supervised adaptation)",
+    "privileged_localization": "training-only official 2D hand boxes expanded 1.25x",
+    "privileged_identity": "training-only fine-grained active-object noun",
+    "inference": "RGB-only",
+    "mask_equivalence": false,
+    "seeds": [53, 54, 55]
+  },
+  "coverage": {
+    "sampled_frames": 5920,
+    "privileged_frames": 5306,
+    "missing_noun": 614,
+    "active_nouns": 71,
+    "clips": 740
+  },
+  "scores_percent": {
+    "clip_global": 71.71,
+    "frame_centroid": 75.29,
+    "raw_patch_composite": 76.43,
+    "partmetric_a101_per_seed": {
+      "53": 80.43,
+      "54": 80.14,
+      "55": 80.43
+    },
+    "partmetric_a101_mean": 80.33,
+    "partmetric_a101_population_sd": 0.13,
+    "probability_ensemble": 81.14
+  },
+  "seed_contrasts_vs_raw_percent": {
+    "53": {"difference": 4.00, "ci95": [1.59, 6.68], "two_sided_p": 0.0006},
+    "54": {"difference": 3.71, "ci95": [1.00, 6.35], "two_sided_p": 0.0076},
+    "55": {"difference": 4.00, "ci95": [1.39, 6.40], "two_sided_p": 0.0045}
+  },
+  "ensemble_contrast_vs_raw_percent": {
+    "difference": 4.71,
+    "ci95": [2.49, 6.84],
+    "two_sided_p": 0.0,
+    "headline": false
+  },
+  "claim_boundary": "This is a box-supervised adaptation, not an annotation-equivalent replication of IKEA mask-supervised PartMetric."
+}
