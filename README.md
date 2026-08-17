@@ -25,6 +25,18 @@ The JSON files in `results/ledgers/` are immutable, per-question outputs used by
 the paper audit. Compact aggregates are in `results/audit/`, and the independent
 confirmation outputs are in `results/confirmatory/`.
 
+## Paper figures
+
+The public, license-safe paper-figure gallery is in
+[`paper_figures/`](paper_figures/). It includes the generated method diagram and
+deterministic result plots with PDF/PNG outputs and regeneration sources.
+
+![Backbone and token-definition sensitivity](paper_figures/fig_backbone_ladder.png)
+
+Figures containing benchmark video frames or manual-image excerpts are not
+redistributed here; those source assets remain governed by their original
+dataset licenses.
+
 ## Environment
 
 The main runs used Python 3.10 and NVIDIA A6000 GPUs. A compatible environment

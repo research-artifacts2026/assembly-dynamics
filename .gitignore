@@ -26,6 +26,7 @@ __pycache__/
 *.jpg
 *.jpeg
 *.png
+!paper_figures/*.png
 *.gif
 *.zip
 *.tar

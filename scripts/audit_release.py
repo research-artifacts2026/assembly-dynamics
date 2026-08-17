@@ -61,6 +61,13 @@ FORBIDDEN_PATH_PARTS = {
     "work",
 }
 FORBIDDEN_FILENAMES = {".netrc", "credentials", "secrets", "tokens"}
+PAPER_FIGURE_ALLOWLIST = {
+    "paper_figures/fig_backbone_ladder.png",
+    "paper_figures/fig_d1_stability.png",
+    "paper_figures/fig_method_background.png",
+    "paper_figures/fig_part_correspondence_method.png",
+    "paper_figures/fig_tmlr_efficiency_backbone.png",
+}
 FORBIDDEN = {
     "author name/account": re.compile(r"(?:fang[ _.-]*xinyue|xinyue[ _.-]*fang|fangxinyue05)", re.IGNORECASE),
     "email address": re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}"),
@@ -120,7 +127,7 @@ def main() -> None:
         size = path.stat().st_size
         if size > MAX_FILE_BYTES:
             failures.append(f"oversized file: {relative} ({size} bytes)")
-        if path.suffix.lower() in FORBIDDEN_SUFFIXES:
+        if path.suffix.lower() in FORBIDDEN_SUFFIXES and relative not in PAPER_FIGURE_ALLOWLIST:
             failures.append(f"excluded artifact type: {relative}")
         if path.name.lower().startswith(".env") or path.name.lower() in FORBIDDEN_FILENAMES:
             failures.append(f"credential file: {relative}")
