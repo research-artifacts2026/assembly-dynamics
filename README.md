@@ -25,13 +25,42 @@ The JSON files in `results/ledgers/` are immutable, per-question outputs used by
 the paper audit. Compact aggregates are in `results/audit/`, and the independent
 confirmation outputs are in `results/confirmatory/`.
 
-## Paper figures
+## Visual overview
 
-The public, license-safe paper-figure gallery is in
-[`paper_figures/`](paper_figures/). It includes the generated method diagram and
-deterministic result plots with PDF/PNG outputs and regeneration sources.
+The public, license-safe figure gallery is in
+[`paper_figures/`](paper_figures/). Each quantitative figure is generated from
+released result files, and each figure includes a PDF/PNG output and its
+regeneration source.
+
+### 1. Controlled representation ladder
 
 ![Backbone and token-definition sensitivity](paper_figures/fig_backbone_ladder.png)
+
+The global-to-centroid gain appears with both DINOv2 scales. The CLIP controls
+serve as a boundary result rather than evidence of broad transfer.
+
+### 2. Training-only part supervision
+
+![PartMetric training and RGB-only inference](paper_figures/fig_part_correspondence_method.png)
+
+Masks and within-product part identities supervise local features during
+training. At test time, the matcher receives RGB-derived patch features only.
+
+### 3. Annotation efficiency and matched raw-patch controls
+
+![Annotation efficiency and raw-patch controls](paper_figures/fig_tmlr_efficiency_backbone.png)
+
+Limited privileged labels recover most of the learned model's performance, but
+the remaining improvement over the matched raw-patch control is small and
+uncertain on IKEA-Bench.
+
+### 4. Seed and held-out-product stability
+
+![D1 stability across seeds and product folds](paper_figures/fig_d1_stability.png)
+
+The complete PartMetric system improves over clip-global pooling for every
+reported training seed and held-out product fold; this stability analysis does
+not make it directly comparable to systems using different resources.
 
 Figures containing benchmark video frames or manual-image excerpts are not
 redistributed here; those source assets remain governed by their original

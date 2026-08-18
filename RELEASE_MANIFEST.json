@@ -4,13 +4,13 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 396,
-      "sha256": "20a56ec3f916411f6e19608d431e7709cb1b214f3918a3b35e4ac812d0d88056"
+      "bytes": 443,
+      "sha256": "7486b55afbb3c6e9453e6f823bb44ca5cc9ff95cec1ae8e5c7cfc676955def49"
     },
     {
       "path": "docs/reproduction.md",
-      "bytes": 3059,
-      "sha256": "72ef80d71c806e3c8284be521e55eb16e2f84bae995d253188c3048baa54f1a8"
+      "bytes": 3143,
+      "sha256": "2ad06a4a8fe7178a937cf51f6f333996d9e99c4ad15f00ab48286fa5edf11713"
     },
     {
       "path": "LICENSE",
@@ -74,8 +74,8 @@
     },
     {
       "path": "paper_figures/figure_plan.md",
-      "bytes": 2013,
-      "sha256": "113f7719cf7f1cdbd9ccece58cf23f66391c9143df9ee86f983e6cebfd580d09"
+      "bytes": 2069,
+      "sha256": "ae14f930a2fe09bc19a3d91ca4326362c33e89cd75e31fbfd8dd54a623501cad"
     },
     {
       "path": "paper_figures/make_backbone_ladder.py",
@@ -99,8 +99,8 @@
     },
     {
       "path": "paper_figures/README.md",
-      "bytes": 1982,
-      "sha256": "92d58da7df3e445cf7fc6a6d7092dbbcfab4e74bf10d8249c5324b76b456bc0a"
+      "bytes": 2030,
+      "sha256": "3fa5fec2ddcf6adcb349f3ec65cc9ae389f047f6c73de33423809bba589581bc"
     },
     {
       "path": "protocol/clip_b32_manifest.json",
@@ -124,13 +124,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 4608,
-      "sha256": "79e3082888f8249fd56e952d0cacc5db48599bbaf3f0134dbb6c1642a903705f"
+      "bytes": 5800,
+      "sha256": "fea97aa8405d36d9bda5c0ee304b4ff996cfe466f18e2fb2ff23e3c09adb8468"
     },
     {
       "path": "requirements.txt",
-      "bytes": 179,
-      "sha256": "138cdade75210156f970adf213d2ac77e02d2f09cd6848f06c16ad67f5734ce9"
+      "bytes": 180,
+      "sha256": "470eedbe7e2784eac2eb0a258138d0b147c74e4200a37aef5b93993dbbd67ed7"
     },
     {
       "path": "results/audit/assembly101_partmetric_a101_summary.json",
@@ -249,13 +249,13 @@
     },
     {
       "path": "scripts/audit_oracle_coverage.py",
-      "bytes": 8867,
-      "sha256": "fa075d7728198df86b4d3fe79e400179b91fb12417356fbefdb996df61e7adec"
+      "bytes": 8869,
+      "sha256": "3817bf499f6835401aac59f8bb9c4517d5e22de1ac8697221281b596e6587049"
     },
     {
       "path": "scripts/audit_release.py",
-      "bytes": 5288,
-      "sha256": "9a1b9e8f926bb0201e6c95e6f9db75b053e0a1096c9fe064d136e8298ab61e93"
+      "bytes": 5365,
+      "sha256": "19b01e1c3590e63d4f7c32170a4ffccf1b320fa8de294449dff8c095f2dfd5cc"
     },
     {
       "path": "scripts/build_confirmatory_artifact.py",
@@ -359,8 +359,8 @@
     },
     {
       "path": "scripts/run_d1_student.py",
-      "bytes": 10166,
-      "sha256": "0b9ac7b38ddf717e3d47a18160e470bf5ca8fe7e1fccb12e65a1830414ef6acb"
+      "bytes": 10168,
+      "sha256": "b806894d935a632a9b1965d562610e661d0cc53482c852a9f5dc1d9bc43ee4d4"
     },
     {
       "path": "scripts/run_d1_temporal_controls.py",
