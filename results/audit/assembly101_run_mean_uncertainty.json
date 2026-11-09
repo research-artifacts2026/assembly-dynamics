@@ -1,0 +1,43 @@
+{
+  "estimand": "mean single-run accuracy minus deterministic raw-patch accuracy",
+  "source": "results/confirmatory/assembly101_confirmatory_partmetric_37toys_680.json",
+  "source_sha256": "0100d0c33d43d6d9c9fed7ab12ed1ea50bcf53fbd359ec5a04bd7022ae340c36",
+  "script_sha256": "7a33179022251fabc5e377bd0d098463e94c1d5ef1e1245800022f942ece3588",
+  "n_pairs": 680,
+  "n_toys": 37,
+  "training_seeds": [
+    53,
+    54,
+    55
+  ],
+  "threshold": 0.5,
+  "threshold_rule": "probability >= threshold",
+  "seed_accuracies": [
+    0.8161764705882353,
+    0.8176470588235294,
+    0.8382352941176471
+  ],
+  "seed_gains": [
+    0.04411764705882353,
+    0.045588235294117645,
+    0.0661764705882353
+  ],
+  "raw_accuracy": 0.7720588235294118,
+  "mean_accuracy": 0.8240196078431373,
+  "population_sd": 0.010069920874595182,
+  "mean_difference": 0.05196078431372549,
+  "ci95": [
+    0.024917036140647233,
+    0.08284897643232646
+  ],
+  "bootstrap": {
+    "method": "paired crossed seed/toy-cluster percentile bootstrap",
+    "repetitions": 20000,
+    "seed": 20261001,
+    "pair_weighted": true,
+    "resample_seeds": true,
+    "shared_cluster_draw_across_seeds": true
+  },
+  "ensemble_accuracy_secondary": 0.8382352941176471,
+  "scope": "Post-review uncertainty analysis of fixed predictions; conditional on observed seeds, toys, folds and training data. No retraining."
+}

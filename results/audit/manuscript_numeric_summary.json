@@ -320,24 +320,28 @@
   },
   "schema_version": "manuscript-numeric-summary-v1",
   "source_sha256": {
-    "protocol/clip_b32_manifest.json": "d6938c6439840e4faa34eaa14742eb4cb351c62fa80c08261fb80a1c4aed611b",
-    "protocol/clip_l14_manifest.json": "0fe577d05e34cab80dff52363e1f789f6c6659ce075924a0d412d4142dbb8f97",
-    "results/audit/assembly101_partmetric_a101_summary.json": "bc6e0b391b7b8be96690a532456a56a98cfc19934ecaacb1a441346aba6e01fc",
-    "results/audit/d1_temporal_controls_summary.json": "169a0824afa3194e0664749470e9b11ea368c8fca420f196f7481360bdb05b6a",
-    "results/audit/method_configuration.json": "9809fdb7ac3820015a752c4c880fd5a2f6be9633353dbcd68f17909755a9ba57",
-    "results/audit/part_correspondence_full.json": "f7a95c7c5fc41a71c218937047aab73034ef5d2931a4ca82cdcb1902ba62d9ef",
-    "results/confirmatory/assembly101_confirmatory_dino_38toys_700.json": "ebbefe35563d0dbf4523b829ceeb740252692b8ff848bf8ad0f6c2de0f916b7e",
-    "results/confirmatory/assembly101_confirmatory_partmetric_37toys_680.json": "9868795525ce25d824f5a557a99a28c11b7e10f066c3f22c476dfac8e8e1089c",
-    "results/confirmatory/clip_l14_336_d1_temporal_controls.json": "1a24a19e52eeced8bd30b0f29caea60af9bb770761da39f526e1ce976e88ef36",
-    "results/ledgers/d1_part_metric_available94_seed53.json": "f85b7073917d152e0146cb435d7fb6da37006240dde161c2eb0d0976aa86f411",
-    "results/ledgers/d1_part_metric_available94_seed54.json": "39a12ba076efc3180ac92f2c67ee5be2b639ef7fce07f8315b151fe91fd4f371",
-    "results/ledgers/d1_part_metric_available94_seed55.json": "feac26ccab7ab71c343b5f019ef165970d53424855b93679b0fa2f375ef991b6",
-    "results/ledgers/d1_partmetric_tmlr_ablation_seed53.json": "84fcb289ce6e2544489ca00944ff953e3082b073f7fad036df2eb1b35dd372f0",
-    "results/ledgers/d1_partmetric_tmlr_ablation_seed54.json": "7a9a343348602a444db20cc509e8ce890c8f13aed4bef4581097c44f37521cfb",
-    "results/ledgers/d1_partmetric_tmlr_ablation_seed55.json": "46e1b437148056eaf1880b005bbc0cc7ce20adf90ad3c8b938ef130069a06f51",
-    "results/ledgers/d1_raw_all_tokens_dinov2_base.json": "2bd6641c1c923a2ce5f9feafd9b497b74578a5835077b42dfc8d236600a8a505",
-    "results/ledgers/d1_raw_all_tokens_dinov2_large.json": "ed9e2e85d2346659254480ace612344f50eff2a6f7586c5b193f4d17c00b3f21",
-    "results/ledgers/t1_raw_patchset_controls.json": "179d74d55f9f0c1f18ad2de5a51cb0385280e1ce4524cef8b7923f0554123e08"
+    "protocol/clip_b32_manifest.json": "0e53d29e8d8a7b124f9ce01fcb638dee946ce25f6a86000fbc284633b08a3444",
+    "protocol/clip_l14_manifest.json": "b9a3031535146e860ea449ac93fcc4e5614113f611f6c2d4c1844fbc876e2d86",
+    "results/audit/assembly101_partmetric_a101_summary.json": "720dde0148fd723c67ad0710c4547a1440fe8a241fb5ab9e97a88f8cadc25329",
+    "results/audit/d1_temporal_controls_summary.json": "babdbad409abf67940aadea35595244cd962c2d6be459774bbd4a65792f32ce9",
+    "results/audit/method_configuration.json": "692ed1a113122146986c327508fcdf3632b0f94b13b03611530d3acba88a58ac",
+    "results/audit/part_correspondence_full.json": "3f62d698bb575d59b9bffcfbcaf386064005116a6a1b924878489eb61e9485a9",
+    "results/confirmatory/assembly101_confirmatory_dino_38toys_700.json": "1caea2ce46fb0eca0dba8873d5110454064d49c5ca94315a0694a40ac30f2612",
+    "results/confirmatory/assembly101_confirmatory_partmetric_37toys_680.json": "0100d0c33d43d6d9c9fed7ab12ed1ea50bcf53fbd359ec5a04bd7022ae340c36",
+    "results/confirmatory/clip_l14_336_d1_temporal_controls.json": "de78ba8e4823fbd9435cba42a7e8ccc654566acddf366e4f0b4b4fc2e76c3825",
+    "results/ledgers/d1_part_metric_available94_seed53.json": "dd7b222f5edb38ea30f4843194961f0d09dbf2b76d1efacce893baa97175d859",
+    "results/ledgers/d1_part_metric_available94_seed54.json": "9513489868ecb0835286d423bdd3e5cdf91565aa27ca3ba2a3ef5821e9914e4e",
+    "results/ledgers/d1_part_metric_available94_seed55.json": "b30c802cc9b11c79e64cf153972e39d6a86bef1d68d310246a719023a4cfd02b",
+    "results/ledgers/d1_partmetric_tmlr_ablation_seed53.json": "dcb4ee3d9698c776de2f14c5b94a090dc82a31bbe1e6f117567df952aed9057d",
+    "results/ledgers/d1_partmetric_tmlr_ablation_seed54.json": "3959fecf536e9048c500461623a4a07fe36cc1992e758e2bd35ad125575c874b",
+    "results/ledgers/d1_partmetric_tmlr_ablation_seed55.json": "2be2efd929779caf4f7887bb6a633bdc3f13e4a43a13c73ac64c5782a9de6676",
+    "results/ledgers/d1_raw_all_tokens_dinov2_base.json": "5a89cf4a21820ced16f8f9745a94dbd5e6d9c2ba2f2d157e1cbbf9dca81f6094",
+    "results/ledgers/d1_raw_all_tokens_dinov2_large.json": "eaa535ea10b9b77e8985e9dc5facbec63db1a5d38e06274ac6faf8e4df5a5fd8",
+    "results/ledgers/t1_part_metric_available94_seed53.json": "c2f6864f6f53163fbe23ab8f65e2fb455f89d07dff185685c2d560c290bf3986",
+    "results/ledgers/t1_part_metric_available94_seed54.json": "de95aa73ee4d5dc1512efb45559b713107227918369a991d8736b188f27a5fb1",
+    "results/ledgers/t1_part_metric_available94_seed55.json": "bbbf4311e437774fa2a96cd6eb1a4bbf812ec6ed541d72a15233576203a2376d",
+    "results/ledgers/t1_raw_patchset_controls.json": "f0c9012c3885ad4e440ff816d884b7d6b9f855af8c66077ab95d36ed3ac63125",
+    "results/ledgers/t1_soft_part_transport_available94_seed53.json": "e5c5755c0ab994984c7f7abe0490903a8f9676858fd69278c8c2b19afbdedf1d"
   },
   "t1": {
     "frame_centroid_minus_global_percent": 1.25,
@@ -393,6 +397,7 @@
         "part": 48.44,
         "seed": 55
       }
-    ]
+    ],
+    "soft_transport_percent": 46.88
   }
 }

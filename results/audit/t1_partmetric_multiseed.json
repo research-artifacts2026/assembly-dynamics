@@ -1,0 +1,66 @@
+{
+    "protocol":  {
+                     "task":  "T1 Step Recognition",
+                     "questions":  320,
+                     "evaluation":  "5-fold product-disjoint OOF",
+                     "privileged_training":  "94 source videos; held-out product fold excluded",
+                     "privileged_frames":  20435,
+                     "privileged_instances":  28065,
+                     "epochs":  6,
+                     "seeds":  [
+                                   53,
+                                   54,
+                                   55
+                               ]
+                 },
+    "source_ledgers":  [
+                           "results/ledgers/t1_part_metric_available94_seed53.json",
+                           "results/ledgers/t1_part_metric_available94_seed54.json",
+                           "results/ledgers/t1_part_metric_available94_seed55.json"
+                       ],
+    "per_seed_accuracy_percent":  {
+                                      "53":  {
+                                                 "raw":  44.6875,
+                                                 "part":  45.3125,
+                                                 "fused":  49.6875,
+                                                 "fused_minus_raw":  5.0
+                                             },
+                                      "54":  {
+                                                 "raw":  44.6875,
+                                                 "part":  47.1875,
+                                                 "fused":  47.8125,
+                                                 "fused_minus_raw":  3.125
+                                             },
+                                      "55":  {
+                                                 "raw":  44.6875,
+                                                 "part":  48.4375,
+                                                 "fused":  50.0,
+                                                 "fused_minus_raw":  5.3125
+                                             }
+                                  },
+    "aggregate_accuracy_percent":  {
+                                       "raw_mean":  44.6875,
+                                       "raw_population_sd":  0.0,
+                                       "part_mean":  46.9792,
+                                       "part_population_sd":  1.2843,
+                                       "fused_mean":  49.1667,
+                                       "fused_population_sd":  0.9660,
+                                       "fused_minus_raw_mean":  4.4792,
+                                       "fused_minus_raw_population_sd":  0.9660
+                                   },
+    "interpretation":  "Fusion improves over the identical raw branch in all three seeds, but the result is reported as a mean and population SD rather than as a significance claim. No structured T1 oracle is reported because the previous aggregate lacked a prediction ledger and executable provenance.",
+    "source_files":  [
+                         {
+                             "path":  "results/ledgers/t1_part_metric_available94_seed53.json",
+                             "sha256":  "c2f6864f6f53163fbe23ab8f65e2fb455f89d07dff185685c2d560c290bf3986"
+                         },
+                         {
+                             "path":  "results/ledgers/t1_part_metric_available94_seed54.json",
+                             "sha256":  "de95aa73ee4d5dc1512efb45559b713107227918369a991d8736b188f27a5fb1"
+                         },
+                         {
+                             "path":  "results/ledgers/t1_part_metric_available94_seed55.json",
+                             "sha256":  "bbbf4311e437774fa2a96cd6eb1a4bbf812ec6ed541d72a15233576203a2376d"
+                         }
+                     ]
+}

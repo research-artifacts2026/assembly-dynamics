@@ -1,7 +1,6 @@
 # Paper figure gallery
 
-This directory contains the license-safe subset of figures used by the anonymous
-manuscript. Each published figure has a vector PDF, a high-resolution PNG for
+This directory contains the license-safe subset of figures used by the paper. Each published figure has a vector PDF, a high-resolution PNG for
 web viewing, and a local regeneration source. Exact numerical plots are
 deterministic; the PartMetric background is illustrative and contains no
 numerical evidence.

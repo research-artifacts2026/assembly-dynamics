@@ -34,7 +34,7 @@
     "confirmatory_manifest": "815d88bf73fb6b08622f68158a96d7438dca3a9995be1b53ac2f2a053045af93",
     "initial_manifest": "4fe86fcdcf931dc041b90bf7e71dac8f3d86163abd297943db8946f8cde3a7bb",
     "partmetric_manifest": "202455fa7aafbdd1484e2396d45d2de5626a951558a55217bc1278370639139b",
-    "partmetric_result": "9868795525ce25d824f5a557a99a28c11b7e10f066c3f22c476dfac8e8e1089c"
+    "partmetric_result": "0100d0c33d43d6d9c9fed7ab12ed1ea50bcf53fbd359ec5a04bd7022ae340c36"
   },
   "status": "passed",
   "video_size_mismatches": []

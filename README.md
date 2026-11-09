@@ -1,13 +1,16 @@
-# Before Correspondence: anonymous research artifact
+# Before Explicit Patch-Level Correspondence
 
-This repository is the anonymous code and result capsule for the paper
-**“Before Correspondence: A Controlled Audit of Aggregation in Cross-View
-Assembly-State Matching.”** It implements the matched representation ladder:
+This repository accompanies **Before Explicit Patch-Level Correspondence:
+A Controlled Audit of Aggregation in Cross-View Assembly-State Matching**.
+The paper and its review record are available on
+[OpenReview](https://openreview.net/forum?id=kB1gGsmS7G).
 
-1. clip-global pooling;
-2. frame-centroid comparison before clip aggregation;
-3. raw patch-set comparison; and
-4. training-only supervised PartMetric variants.
+The study compares four inputs to downstream classifiers.
+
+1. Clip-global features summarize each clip.
+2. Frame-centroid features add similarities between spatial averages of patch tokens.
+3. The raw-patch composite compares sets of individual frozen patch tokens.
+4. PartMetric adds a learned token selector and local metric trained with part annotations.
 
 The release covers IKEA-Bench D1/T1, the initial and non-overlapping
 Assembly101 replications, DINOv2-B/L controls, CLIP boundary tests, annotation
@@ -36,8 +39,8 @@ regeneration source.
 
 ![Backbone and token-definition sensitivity](paper_figures/fig_backbone_ladder.png)
 
-The global-to-centroid gain appears with both DINOv2 scales. The CLIP controls
-serve as a boundary result rather than evidence of broad transfer.
+Frame-centroid features improve downstream D1 accuracy with both frozen
+DINOv2 encoders. The gain is uncertain with the tested CLIP encoders.
 
 ### 2. Training-only part supervision
 
@@ -82,18 +85,22 @@ appropriate PyTorch wheel before the remaining requirements when necessary.
 
 ## Reproduce the numeric audit
 
-The following command rebuilds `results/audit/manuscript_numeric_summary.json`
-from the released source ledgers and fixed bootstrap seeds:
+These commands rebuild the manuscript summary and the Assembly101 run-mean
+interval from released records. The interval script requires NumPy.
 
 ```bash
 python scripts/build_manuscript_numeric_summary.py
-git diff --exit-code results/audit/manuscript_numeric_summary.json
+python scripts/compute_a101_run_mean_uncertainty.py
+git diff --exit-code -- results/audit/manuscript_numeric_summary.json results/audit/assembly101_run_mean_uncertainty.json
 ```
 
-The summary contains the values printed in the manuscript, source-file SHA-256
-digests, the three-seed means and population standard deviations, and the paired
-product-cluster bootstrap intervals. The bootstrap family is fixed at 20,000
-replicates; the relevant seeds are recorded in the generated JSON.
+The summary computes T1 accuracy and population standard deviation from the
+three per-question prediction ledgers. The
+[T1 evidence index](results/audit/t1_partmetric_multiseed.json) lists their
+paths and SHA-256 digests. The Assembly101 script compares the mean accuracy
+across three PartMetric training runs with the deterministic raw-patch baseline.
+Its seed/toy-cluster interval is separate from the result for the
+probability-averaged ensemble.
 
 See [`docs/reproduction.md`](docs/reproduction.md) for the complete artifact
 layout, integrity checks, required external assets, and reproduction workflow.
@@ -114,21 +121,19 @@ layout, integrity checks, required external assets, and reproduction workflow.
 - `scripts/compute_representation_ladder_contrasts.py`: planned paired
   uncertainty comparisons.
 
-Every script exposes its full interface with `python scripts/<name>.py --help`.
+Experiment entry points expose their options with `python scripts/<name>.py --help`.
 The frozen confirmation protocol and execution deviations are documented under
 `protocol/`.
 
 ## Claim boundary
 
-This artifact supports a controlled diagnosis: under the studied DINOv2
-protocols, preserving frame-level evidence before clip aggregation explains most
-of the improvement over a clip-global baseline. It does not establish a
-universal pooling law, a state-of-the-art claim, or complete assembly
-understanding. CLIP and video-to-manual results are boundary evidence rather than
-broad-transfer evidence.
+On IKEA-Bench D1, adding frame-centroid similarities recovers most of the
+observed accuracy gain from clip-global features to the raw-patch composite with
+either frozen DINOv2 encoder. The inputs also differ in token source and
+summary statistics, so the role of aggregation timing remains unresolved.
+The tested CLIP and video-to-manual comparisons leave broader transfer uncertain.
 
 ## License
 
 Code is released under the Apache License 2.0. Dataset assets, annotations,
 pretrained weights, and benchmark materials remain under their original terms.
-Authorship and archival citation metadata will be added after double-blind review.

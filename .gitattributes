@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Preserve the original SHA-256 digests of these CRLF ledgers.
+results/ledgers/t1_part_metric_available94_seed53.json -text !eol whitespace=cr-at-eol
+results/ledgers/t1_soft_part_transport_available94_seed53.json -text !eol whitespace=cr-at-eol

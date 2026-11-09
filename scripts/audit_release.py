@@ -150,7 +150,7 @@ def main() -> None:
         "file_count": len(entries),
         "files": entries,
     }
-    MANIFEST.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    MANIFEST.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(f"Release audit passed for {len(entries)} files; wrote {MANIFEST.name}.")
 
 

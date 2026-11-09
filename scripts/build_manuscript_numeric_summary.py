@@ -26,6 +26,10 @@ SOURCES = {
     "d1_part_55": "results/ledgers/d1_part_metric_available94_seed55.json",
     "t1": "results/audit/part_correspondence_full.json",
     "t1_raw": "results/ledgers/t1_raw_patchset_controls.json",
+    "t1_part_53": "results/ledgers/t1_part_metric_available94_seed53.json",
+    "t1_part_54": "results/ledgers/t1_part_metric_available94_seed54.json",
+    "t1_part_55": "results/ledgers/t1_part_metric_available94_seed55.json",
+    "t1_soft": "results/ledgers/t1_soft_part_transport_available94_seed53.json",
     "assembly_initial": "results/audit/assembly101_partmetric_a101_summary.json",
     "assembly_confirm_dino": "results/confirmatory/assembly101_confirmatory_dino_38toys_700.json",
     "assembly_confirm_part": "results/confirmatory/assembly101_confirmatory_partmetric_37toys_680.json",
@@ -178,9 +182,29 @@ def main() -> None:
         for row in payload["ledger"]
     )
 
-    t1_fused = float(t1["t1"]["aggregate"]["fused"]["mean"])
+    for source in t1["source_files"]:
+        if sha256(source["path"]) != source["sha256"]:
+            raise ValueError(f"PartMetric ledger hash mismatch: {source['path']}")
+
+    t1_per_seed = []
+    for seed in (53, 54, 55):
+        rows = data[f"t1_part_{seed}"]["ledger"]
+        accuracy = {
+            branch: fmean(row[f"{branch}_prediction"] == row["answer"] for row in rows)
+            for branch in ("raw", "part", "fused")
+        }
+        t1_per_seed.append({
+            "seed": seed,
+            **accuracy,
+            "fused_delta_vs_raw": accuracy["fused"] - accuracy["raw"],
+        })
+    soft_accuracy = fmean(row["prediction"] == row["answer"] for row in data["t1_soft"]["ledger"])
+    if t1_per_seed != t1["t1"]["per_seed"] or soft_accuracy != t1["t1"]["soft_transport_negative_control"]:
+        raise ValueError("T1 predictions disagree with the archived PartMetric audit")
+
+    t1_fused = fmean(row["fused"] for row in t1_per_seed)
     t1_centroid = float(t1_raw["scores"]["frame_centroid"]["accuracy"])
-    t1_global = float(t1["t1"]["aggregate"]["raw"]["mean"])
+    t1_global = fmean(row["raw"] for row in t1_per_seed)
     t1_raw_composite = float(t1_raw["scores"]["raw_composite"]["accuracy"])
 
     output = {
@@ -259,7 +283,8 @@ def main() -> None:
             "maximum_probability_discrepancy": max_probability_discrepancy,
         },
         "t1": {
-            "per_seed": t1["t1"]["per_seed"],
+            "per_seed": t1_per_seed,
+            "soft_transport_percent": paper_percent(soft_accuracy),
             "per_seed_percent": [
                 {
                     "seed": int(row["seed"]),
@@ -268,18 +293,14 @@ def main() -> None:
                     "fused": paper_percent(row["fused"]),
                     "fused_delta": paper_percent(row["fused_delta_vs_raw"]),
                 }
-                for row in t1["t1"]["per_seed"]
+                for row in t1_per_seed
             ],
-            "part_mean_percent": paper_percent(t1["t1"]["aggregate"]["part"]["mean"]),
-            "part_population_sd_percent": paper_percent(
-                t1["t1"]["aggregate"]["part"]["population_std"]
-            ),
+            "part_mean_percent": paper_percent(fmean(row["part"] for row in t1_per_seed)),
+            "part_population_sd_percent": paper_percent(pstdev(row["part"] for row in t1_per_seed)),
             "fused_mean_percent": paper_percent(t1_fused),
-            "fused_population_sd_percent": paper_percent(
-                t1["t1"]["aggregate"]["fused"]["population_std"]
-            ),
+            "fused_population_sd_percent": paper_percent(pstdev(row["fused"] for row in t1_per_seed)),
             "fused_delta_mean_percent": paper_percent(
-                t1["t1"]["aggregate"]["fused_delta_vs_raw"]["mean"]
+                fmean(row["fused_delta_vs_raw"] for row in t1_per_seed)
             ),
             "frame_centroid_minus_global_percent": paper_percent(t1_centroid - t1_global),
             "fused_minus_raw_patch_percent": paper_percent(t1_fused - t1_raw_composite),
@@ -287,7 +308,7 @@ def main() -> None:
         },
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(json.dumps(output, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(output, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(output, indent=2, sort_keys=True))
 
 
